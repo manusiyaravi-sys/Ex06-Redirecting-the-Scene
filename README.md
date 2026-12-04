@@ -68,3 +68,4 @@ public class coding : MonoBehaviour
 <img width="1270" height="637" alt="image" src="https://github.com/user-attachments/assets/e323fa78-fcb2-442b-bfef-d4f3f914336c" />
 
 ## Result:
+The above C# coding is successfully redirecting the scene in the unity engine.

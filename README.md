@@ -61,7 +61,10 @@ public class coding : MonoBehaviour
 }
 ```
 ## Output:
-<img width="1270" height="637" alt="image" src="https://github.com/user-attachments/assets/9b04d6a5-2e3c-487e-94f5-1304946673ad" />
+<img width="1492" height="785" alt="image" src="https://github.com/user-attachments/assets/d3dfc8d3-19c0-4626-9b68-c5717bf29436" />
+
+
 <img width="1491" height="742" alt="image" src="https://github.com/user-attachments/assets/6e614b42-67d6-457a-927f-bae323de94c4" />
+<img width="1270" height="637" alt="image" src="https://github.com/user-attachments/assets/e323fa78-fcb2-442b-bfef-d4f3f914336c" />
 
 ## Result:
